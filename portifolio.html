@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Portfólio — Seu Nome</title>
+		<meta name="description" content="Portfólio pessoal com projetos, habilidades e contato." />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="brand" href="#">Seu Nome</a>
+				<button class="nav-toggle" aria-expanded="false" aria-label="Abrir menu">
+					<span class="hamburger"></span>
+				</button>
+				<nav class="site-nav" id="site-nav">
+					<ul>
+						<li><a href="#about">Sobre</a></li>
+						<li><a href="#projects">Projetos</a></li>
+						<li><a href="#skills">Habilidades</a></li>
+						<li><a href="#contact">Contato</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-inner">
+					<div class="hero-text">
+						<h1>Olá, eu sou Seu Nome.</h1>
+						<p class="lead">Desenvolvedor web — construo aplicações focadas em desempenho e experiência do usuário.</p>
+						<p>
+							<a class="btn primary" href="#projects">Ver projetos</a>
+							<a class="btn outline" href="#contact">Entrar em contato</a>
+						</p>
+					</div>
+					<div class="hero-image" aria-hidden="true">
+						<!-- Placeholder illustration -->
+						<svg width="300" height="220" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" role="img">
+							<rect width="300" height="220" rx="12" fill="#E6F0FF" />
+							<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#3b82f6" font-size="20">Sua imagem</text>
+						</svg>
+					</div>
+				</div>
+			</section>
+
+			<section id="about" class="section container">
+				<h2>Sobre mim</h2>
+				<p>
+					Sou um desenvolvedor com experiência em HTML, CSS e JavaScript. Gosto de aprender novas tecnologias e construir
+					experiências web responsivas e acessíveis.
+				</p>
+				<p>Atualmente trabalhando em projetos pessoais e contribuindo para projetos open-source.</p>
+			</section>
+
+			<section id="projects" class="section container">
+				<h2>Projetos</h2>
+				<div class="projects-grid">
+					<article class="project-card">
+						<h3>Projeto A</h3>
+						<p class="muted">Uma breve descrição do projeto A. Tecnologias: HTML, CSS, JS.</p>
+						<p><a href="#" class="btn small">Ver</a></p>
+					</article>
+
+					<article class="project-card">
+						<h3>Projeto B</h3>
+						<p class="muted">Uma breve descrição do projeto B. Tecnologias: React, Node.js.</p>
+						<p><a href="#" class="btn small">Ver</a></p>
+					</article>
+
+					<article class="project-card">
+						<h3>Projeto C</h3>
+						<p class="muted">Uma breve descrição do projeto C. Tecnologias: Python, Flask.</p>
+						<p><a href="#" class="btn small">Ver</a></p>
+					</article>
+				</div>
+			</section>
+
+			<section id="skills" class="section container">
+				<h2>Habilidades</h2>
+				<ul class="skills-list">
+					<li>HTML & CSS</li>
+					<li>JavaScript (ES6+)</li>
+					<li>React / Next.js</li>
+					<li>Node.js & Express</li>
+					<li>Python</li>
+				</ul>
+			</section>
+
+			<section id="contact" class="section container contact-section">
+				<h2>Contato</h2>
+				<div class="contact-grid">
+					<form id="contact-form" class="contact-form" novalidate>
+						<label for="name">Nome</label>
+						<input id="name" name="name" type="text" required />
+
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" required />
+
+						<label for="message">Mensagem</label>
+						<textarea id="message" name="message" rows="6" required></textarea>
+
+						<div class="form-actions">
+							<button type="submit" class="btn primary">Enviar</button>
+							<button type="reset" class="btn outline">Limpar</button>
+						</div>
+
+						<p id="form-status" role="status" aria-live="polite" class="form-status"></p>
+					</form>
+
+					<aside class="contact-info">
+						<h3>Vamos conversar</h3>
+						<p class="muted">Você pode me encontrar nas redes ou enviar um email:</p>
+						<ul>
+							<li>Email: <a href="mailto:seu.email@exemplo.com">seu.email@exemplo.com</a></li>
+							<li>GitHub: <a href="#">github.com/seu-usuario</a></li>
+							<li>LinkedIn: <a href="#">linkedin.com/in/seu-perfil</a></li>
+						</ul>
+					</aside>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<p>© <span id="year"></span> Seu Nome. Todos os direitos reservados.</p>
+				<p class="muted">Feito com ♥ — HTML, CSS & JavaScript</p>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
